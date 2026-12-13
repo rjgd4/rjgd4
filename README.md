@@ -4,13 +4,6 @@
 
 Final-year engineering student at **Institut d'Optique Graduate School (SupOptique)**, also enrolled in the **Master AIMA** (Advanced Imaging and Material Appearance, Jean Monnet University). I combine deep learning, physics-based modelling and experimental optics to build imaging systems that are both intelligent and physically grounded.
 
-## Research interests
-
-- Deep learning for computational and medical imaging
-- Generative models (VAE, β-VAE) and latent-space analysis
-- Physics-informed modelling and material appearance
-- Computer vision for optical and industrial systems
-
 ## Selected projects
 
 | Project | Description | Stack |
